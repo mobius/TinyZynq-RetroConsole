@@ -29,12 +29,18 @@
 
 Git 子模块是源码发布快照。完整构建还需要对应工程文档记录的开源上游依赖、SDK 和板卡运行包。构建目录、测试镜像、个人配置、商业 ROM、存档及 BIOS 均留在本机或板上 SD 卡。
 
-## GitHub 仓库布局
+## 从 GitHub 获取源码
 
-`.gitmodules` 使用 `../tinyzynq-<平台>.git` 和 `../tinyzynq-shared-<组件>.git`。发布时，将总仓库和这些仓库放在同一 GitHub 所有者名下。先推送每个子模块当前提交，再推送总仓库记录的引用。随后可用 `git clone --recurse-submodules` 获取总仓库固定的版本。
+主仓库和 19 个子模块都是私有仓库。请用拥有这些仓库读取权限的 GitHub 账号登录 Git Credential Manager。Windows 建议选用较短的本地路径。
 
-提交前核对上游许可证、源码授权和各平台回归结果。源码保留原有版权和许可声明，构建依赖按各原工程记录获取。
+~~~powershell
+git clone --recurse-submodules https://github.com/mobius/TinyZynq-RetroConsole.git
+cd TinyZynq-RetroConsole
+py -3.11 tools/verify-production.py all
+~~~
 
-## 从源码构建
+如果已经克隆主仓库，运行 `git submodule sync --recursive` 和 `git submodule update --init --recursive` 即可同步锁定版本。请勿用 `--remote` 替代版本固定操作。
 
-[统一构建、依赖配置和验证范围](BUILD.md)
+子模块通过同一 GitHub 账号下的相对 URL 引用。PSX 和 N64 分别使用 `tinyzynq-retro-psx` 和 `tinyzynq-retro-n64`，其余平台使用 `tinyzynq-<平台>`，共享组件使用 `tinyzynq-shared-<组件>`。
+
+[FPGA 生产位流构建与实机矩阵](FPGA-PRODUCTION.md) · [统一构建、依赖配置和验证范围](BUILD.md)

@@ -6,7 +6,7 @@
 
 ## 入口
 
-在总仓库检出所需子模块。第一次使用时运行 `git submodule update --init --recursive`。本地尚未发布的仓库需要将子模块 URL 配置到本地 Git 镜像。不要复制旧工程的 build 目录。
+在总仓库检出所需子模块。第一次使用时运行 `git submodule update --init --recursive`。请确认当前账号有权读取全部私有子模块。不要复制旧工程的 build 目录。
 
 Linux 需要 Python 3.10+、Git、tar、patch、make、CMake 3.21+、GCC/G++、arm-linux-gnueabihf-gcc/g++、Icarus Verilog、Verilator。使用 Windows 时由 PowerShell 调用 WSL Ubuntu。建议在 Linux 本地文件系统保留临时空间。
 

@@ -1,6 +1,6 @@
 [submodule "tinyzynq-psx"]
 	path = platforms/psx
-	url = ../tinyzynq-psx.git
+	url = ../tinyzynq-retro-psx.git
 [submodule "tinyzynq-megadrive"]
 	path = platforms/megadrive
 	url = ../tinyzynq-megadrive.git
@@ -42,7 +42,7 @@
 	url = ../tinyzynq-saturn.git
 [submodule "tinyzynq-n64"]
 	path = platforms/n64
-	url = ../tinyzynq-n64.git
+	url = ../tinyzynq-retro-n64.git
 [submodule "tinyzynq-sms"]
 	path = platforms/sms
 	url = ../tinyzynq-sms.git
