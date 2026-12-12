@@ -1,0 +1,57 @@
+[submodule "tinyzynq-psx"]
+	path = platforms/psx
+	url = ../tinyzynq-psx.git
+[submodule "tinyzynq-megadrive"]
+	path = platforms/megadrive
+	url = ../tinyzynq-megadrive.git
+[submodule "tinyzynq-nes"]
+	path = platforms/nes
+	url = ../tinyzynq-nes.git
+[submodule "tinyzynq-snes"]
+	path = platforms/snes
+	url = ../tinyzynq-snes.git
+[submodule "tinyzynq-gba"]
+	path = platforms/gba
+	url = ../tinyzynq-gba.git
+[submodule "tinyzynq-gbc"]
+	path = platforms/gbc
+	url = ../tinyzynq-gbc.git
+[submodule "tinyzynq-cps1"]
+	path = platforms/cps1
+	url = ../tinyzynq-cps1.git
+[submodule "tinyzynq-cps15"]
+	path = platforms/cps15
+	url = ../tinyzynq-cps15.git
+[submodule "tinyzynq-cps2"]
+	path = platforms/cps2
+	url = ../tinyzynq-cps2.git
+[submodule "tinyzynq-cps3"]
+	path = platforms/cps3
+	url = ../tinyzynq-cps3.git
+[submodule "tinyzynq-neogeo"]
+	path = platforms/neogeo
+	url = ../tinyzynq-neogeo.git
+[submodule "tinyzynq-pc88"]
+	path = platforms/pc88
+	url = ../tinyzynq-pc88.git
+[submodule "tinyzynq-pc98"]
+	path = platforms/pc98
+	url = ../tinyzynq-pc98.git
+[submodule "tinyzynq-saturn"]
+	path = platforms/saturn
+	url = ../tinyzynq-saturn.git
+[submodule "tinyzynq-n64"]
+	path = platforms/n64
+	url = ../tinyzynq-n64.git
+[submodule "tinyzynq-sms"]
+	path = platforms/sms
+	url = ../tinyzynq-sms.git
+[submodule "tinyzynq-shared-multicore"]
+	path = shared/multicore
+	url = ../tinyzynq-shared-multicore.git
+[submodule "tinyzynq-shared-arcade"]
+	path = shared/arcade
+	url = ../tinyzynq-shared-arcade.git
+[submodule "tinyzynq-shared-homebrew"]
+	path = shared/homebrew
+	url = ../tinyzynq-shared-homebrew.git
