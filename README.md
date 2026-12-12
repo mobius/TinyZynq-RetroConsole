@@ -21,11 +21,13 @@
 | Nintendo 64 | [n64](platforms/n64) |
 | Sega Master System | [sms](platforms/sms) |
 
-共用部分位于 [统一启动器与板级接口](shared/multicore)、[街机共用装配与运行代码](shared/arcade) 和 [自制程序任务脚本](shared/homebrew)。
+共用部分位于 [统一启动器与板级接口](shared/multicore)、[街机共用装配与运行代码](shared/arcade) 和 [Zed 自制游戏开发环境](shared/homebrew)。
 
 ## 本机开发和回归
 
-本机迁移的 `tiny-zynq-*` 与 `kiroween-n64` 目录保存原布局的源码、SDK 依赖和选定构建产物。运行工具时仍从对应工程目录进入，三平台自制程序从 `tiny-zynq-retro-homebrew` 打开 Zed。实机与本机回归日志在 `validation/`。历史位流和测试产物请按对应版本的验收记录核对。
+用 Zed 打开 [shared/homebrew](shared/homebrew) 即可编辑 PSX、N64 和 Saturn 的自制程序。该子模块也可[独立克隆](https://github.com/mobius/tinyzynq-shared-homebrew)，包含三个平台的 C 示例、SDK 安装脚本、PC 验证和 SD 部署任务。按 `Ctrl+Shift+P` 执行 `task: spawn` 选择任务。
+
+本机旧工程和历史验证记录已移到同级的 `TinyZynq-RetroConsole-Legacy` 归档。旧目录中的 SDK 缓存可在离线构建时复用。
 
 Git 子模块是源码发布快照。完整构建还需要对应工程文档记录的开源上游依赖、SDK 和板卡运行包。构建目录、测试镜像、个人配置、商业 ROM、存档及 BIOS 均留在本机或板上 SD 卡。
 
