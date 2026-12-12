@@ -1,0 +1,53 @@
+{
+  "jtcores": ["tiny-zynq-cps/third_party/jtcores", "https://github.com/jotego/jtcores.git", "ea0ef4e973a0010cc697090196251c4962846814"],
+  "cui": [
+    "tiny-zynq-multicore/third_party/CUI",
+    "https://github.com/yappologistic/CUI.git",
+    "7bfb39ddaa5d0fd2dd9aacb0850d4767e2449d7f"
+  ],
+  "sms": [
+    "tiny-zynq-sms/third_party/SMS_MiSTer",
+    "https://github.com/MiSTer-devel/SMS_MiSTer.git",
+    "bb77fbd8deca57e384d276e0ddb0454ee0242d32"
+  ],
+  "psx": [
+    "tiny-zynq-ps1/upstream",
+    "https://github.com/notaz/pcsx_rearmed.git",
+    "8b6c163575e6ce9a0537553e0d4ed4225315955e"
+  ],
+  "chdr": [
+    "tiny-zynq-ps1/upstream/deps/libchdr",
+    "https://github.com/rtissera/libchdr.git",
+    "9ccd3a78e239246ee6e1166e1be82ab0ff0dcddb"
+  ],
+  "common": [
+    "tiny-zynq-ps1/upstream/deps/libretro-common",
+    "https://github.com/libretro/libretro-common.git",
+    "f0173cc9c0d354c0a97ab4c4d075dc560ccc5988"
+  ],
+  "pico": [
+    "tiny-zynq-ps1/upstream/frontend/libpicofe",
+    "https://github.com/notaz/libpicofe.git",
+    "a2697389e76744cfa0c56c13a172845c45ede719"
+  ],
+  "saturn": [
+    "tiny-zynq-saturn/third_party/yabause",
+    "https://github.com/libretro/yabause.git",
+    "8926b0c6c347f8c5c755911ddb0ac695420ffbf8"
+  ],
+  "soundtouch": [
+    "tiny-zynq-psx-pl-gpu/third_party/soundtouch",
+    "https://codeberg.org/soundtouch/soundtouch.git",
+    "d994965fbbcf0f6ceeed0e72516968130c2912f0"
+  ],
+  "pc98": [
+    "tiny-zynq-pc98/upstream",
+    "https://github.com/AZO234/NP2kai.git",
+    "5939e0c6d5985c4c08fc70f289a83290e5d3e6f7"
+  ],
+  "pc88": [
+    "tiny-zynq-pc88/upstream",
+    "https://github.com/libretro/quasi88-libretro.git",
+    "7884be5277776a5d8c4fdc4e574e9b5b589945c9"
+  ]
+}
