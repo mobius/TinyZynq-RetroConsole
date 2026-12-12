@@ -1,5 +1,9 @@
 # 从子模块构建 TinyZynq RetroConsole
 
+## 生产版 FPGA 位流
+
+见 [完整复建命令与实机矩阵](FPGA-PRODUCTION.md)。生产目标统一使用 tools/run-production.py。下方早期检查记录保留作历史对照。
+
 ## 入口
 
 在总仓库检出所需子模块。第一次使用时运行 `git submodule update --init --recursive`。本地尚未发布的仓库需要将子模块 URL 配置到本地 Git 镜像。不要复制旧工程的 build 目录。
@@ -78,7 +82,7 @@ py -3 tools/vivado-build.py sms --vivado $vivado --cache (Get-Location).Path
 
 上述两项直接运行了对应 Tcl。SMS 外层重定向日志曾报 Common 17-354，无法写入 C。Vivado 主日志没有该错误，时序报告通过，写位流命令成功。按新增 Python 包装器的严格规则，含 ERROR 的运行仍应复查。未将这两个新位流写到板上。
 
-### 仍需完成的发布验证
+### 早期检查时的待办（最新状态见文首生产版矩阵）
 
 1. MD、NES、SNES、GBA、GBC 需要补齐各自的板级源码生成顺序、旋转与写实外壳配置。NES 音频更新脚本还直接引用上一版 XPR。
 2. CPS、Neo Geo 需要锁定完整第三方 RTL 链和顶层生成物。CPS3 部分综合脚本依赖 Verilator 先生成源文件表。

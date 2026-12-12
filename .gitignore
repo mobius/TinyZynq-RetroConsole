@@ -6,3 +6,5 @@
 !/shared/
 !/tools/
 !/BUILD.md
+!/FPGA-PRODUCTION.md
+/tools/__pycache__/

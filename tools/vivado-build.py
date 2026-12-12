@@ -17,7 +17,7 @@ parser.add_argument("--parent", type=Path, help="Short path on local NTFS")
 opts = parser.parse_args()
 if not opts.vivado:
     parser.error("Provide --vivado PATH/TO/vivado.bat")
-dest = Path(tempfile.mkdtemp(prefix="tz-", dir=opts.parent)).resolve()
+dest = Path(tempfile.mkdtemp(prefix="tz-", dir=opts.parent.resolve() if opts.parent else None)).resolve()
 print("Build directory", dest, flush=True)
 
 def git(path, *args):
@@ -40,7 +40,7 @@ if opts.target == "sms":
     dep = dest/rel
     dep.mkdir(parents=True, exist_ok=True)
     git(dep, "init", "-q")
-    git(dep, "fetch", "--no-tags", "--depth=1", opts.cache/rel if opts.cache else url, pin)
+    git(dep, "fetch", "--no-tags", "--depth=1", opts.cache.resolve()/rel if opts.cache else url, pin)
     git(dep, "checkout", "--detach", pin)
     subprocess.run([sys.executable, "host/prepare.py"], cwd=project, check=True)
     script, token, bit = "host/build_board.tcl", "SMS_BOARD_BUILD_READY", "build/board/sms-selftest.bit"

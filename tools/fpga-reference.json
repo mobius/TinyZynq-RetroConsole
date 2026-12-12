@@ -1,0 +1,454 @@
+{
+  "menu4": {
+    "source_sha256": "25b4995fababaa6964a86ae902839b2ec05b8d5d103c543dbaf500ac8e37c0e2",
+    "pcap_sha256": "9c2f2520d190d653a43f73560dc056198bc83cf099f251eb454223dd6d0bc4e7",
+    "wns_ns": 6.053,
+    "whs_ns": 0.009,
+    "warnings": [],
+    "elapsed_sec": 282,
+    "board": "Four HP clocks, M720 readback, menu return and cold boot."
+  },
+  "snes": {
+    "source_sha256": "020f5e6f2ecac71b9704a557334985a645909fa3c5d45d5fc9c960f30df17d0e",
+    "pcap_sha256": "50ab6a1b33e50e6107589427b978a943e28f4d9ce98acfc056c07a79f2ec1b30",
+    "wns_ns": 0.398,
+    "whs_ns": 0.032,
+    "warnings": [
+      "Common 17-55",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "snes": {
+        "media": "最终幻想4.sfc",
+        "installed_match": false,
+        "returned": true,
+        "sd_sha256": "c83dfede7316648cabe2aee968e9d8979a8b93ac3beb2888a8b517092783384d"
+      }
+    },
+    "elapsed_sec": 1582
+  },
+  "sms": {
+    "source_sha256": "5380b7fc549a054eccbaf50c0aa90ede45967aa6e3604fdef57f9ca7ba39f111",
+    "pcap_sha256": "266e56a051a44bccad0068c067cae7405bff349afd8ee783a06c5a3a65357c78",
+    "wns_ns": 2.984,
+    "whs_ns": 0.016,
+    "warnings": [],
+    "elapsed_sec": 509,
+    "board": "XSDB programmed, user confirmed video, audio and KEY2. Cold boot and launcher SHA verified."
+  },
+  "pc88": {
+    "source_sha256": "e450f23c716c5dc6c5b5ff195b30b4ae3555d1d5148aa72c1b5d25b1da186d3e",
+    "pcap_sha256": "2210d0d4d8277e0db29a88c57704345e022c2567ec1fa232112b8faf973f3bce",
+    "wns_ns": 4.888,
+    "whs_ns": 0.029,
+    "warnings": [],
+    "trials": {
+      "pc88": {
+        "media": "PC88 换盘自测.m3u",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "2210d0d4d8277e0db29a88c57704345e022c2567ec1fa232112b8faf973f3bce",
+        "stop": "assisted; DISPLAY_DRAINED and menu confirmed"
+      },
+      "pc98": {
+        "media": "Rusty (C-Lab).hdi",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "2210d0d4d8277e0db29a88c57704345e022c2567ec1fa232112b8faf973f3bce"
+      }
+    },
+    "elapsed_sec": 278
+  },
+  "cps2": {
+    "source_sha256": "3febfcb7ac0466dbced32189e111874e36ded439b67503c206233f98af2c2061",
+    "pcap_sha256": "4a4b3c73377dafb5ec0b6d3d8599b302a69274860bcd6c1ba7a098e8f8f0337b",
+    "wns_ns": 0.057,
+    "whs_ns": 0.016,
+    "warnings": [
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "cps2": {
+        "media": "avsp.zip",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "4a4b3c73377dafb5ec0b6d3d8599b302a69274860bcd6c1ba7a098e8f8f0337b"
+      }
+    },
+    "elapsed_sec": 722
+  },
+  "megadrive": {
+    "source_sha256": "93ffc5ef1bf6c88acc00a20bc29b9896291f56243e3d428a83d8927cb3d4b6be",
+    "pcap_sha256": "0a67e4f83e0720dbed1284a1d5abdde838a8eee0b0380b538e8b6d0398ba198c",
+    "wns_ns": 0.554,
+    "whs_ns": 0.012,
+    "warnings": [
+      "Common 17-55",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "megadrive": {
+        "media": "contra-j.md",
+        "installed_match": false,
+        "returned": true,
+        "sd_sha256": "1538516714f47956374bcc9e624a7bc068d3e370d733bd14c28992af59fa049b"
+      }
+    },
+    "elapsed_sec": 654
+  },
+  "saturn": {
+    "source_sha256": "dbe796582ad76e722a166d78f05a36f57b961f5d192d05ac3ee7ecea15073f9b",
+    "pcap_sha256": "f947fc2fe4febffdd2311b6a9d8128198e16a535fb46baa571c2c9fd4a0b7b66",
+    "wns_ns": 0.524,
+    "whs_ns": 0.009,
+    "warnings": [
+      "BD 41-737",
+      "BD 41-759",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "saturn": {
+        "media": "Dragon Force (Japan) (Rev A) (10M)/Dragon Force (Japan) (Rev A) (10M).cue",
+        "installed_match": false,
+        "returned": true,
+        "sd_sha256": "d12e2faa8a5bee890e8a5fa75a2ecdfd9cf45ccbd1506457df1390899978baab"
+      }
+    },
+    "elapsed_sec": 572
+  },
+  "nes": {
+    "source_sha256": "4a8f42c6720776d8bb811be3fbc9135dcc9a1acf952dfedd750807433bfdd07e",
+    "pcap_sha256": "6c79be59b542511fa8501b486e58e4f9da2f639a4b8248680166a4573551303e",
+    "wns_ns": 0.51,
+    "whs_ns": 0.022,
+    "warnings": [
+      "Common 17-55"
+    ],
+    "trials": {
+      "nes": {
+        "media": "忍者龙剑传2.nes",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "6c79be59b542511fa8501b486e58e4f9da2f639a4b8248680166a4573551303e"
+      }
+    },
+    "elapsed_sec": 426
+  },
+  "cps15": {
+    "source_sha256": "38dfdcaa12c624262413d4bc33287bad682d888f9920c5484781a04c31e77fc3",
+    "pcap_sha256": "f87eeb262e1e8bf407c216529f918e412d860cd8c081335d78a4a632fb5f7d84",
+    "wns_ns": 0.196,
+    "whs_ns": 0.025,
+    "warnings": [
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "cps15": {
+        "media": "dino.zip",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "f87eeb262e1e8bf407c216529f918e412d860cd8c081335d78a4a632fb5f7d84"
+      }
+    },
+    "elapsed_sec": 689
+  },
+  "cps3": {
+    "source_sha256": "4228efff6b0673a60231adc974a95a3b4cb8135be72c8608539998947309fe67",
+    "pcap_sha256": "2048e646de1e4eeed852c4f0087a4b6dc051748bd31503b86a20b318f5432f49",
+    "wns_ns": 0.043,
+    "whs_ns": 0.02,
+    "warnings": [
+      "Route 35-39",
+      "Timing 38-282",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "cps3": {
+        "media": "sfiii3n",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "2048e646de1e4eeed852c4f0087a4b6dc051748bd31503b86a20b318f5432f49"
+      }
+    },
+    "elapsed_sec": 1555
+  },
+  "neogeo": {
+    "source_sha256": "3d5bc9010f3de45402e68d006bb2475eacdd28e78cb5a8b93b51e737732210b6",
+    "pcap_sha256": "73413ebb03f59ce7d4a057fc64c5692390c49f63bab57a781389e19b6afcf210",
+    "wns_ns": 0.261,
+    "whs_ns": 0.011,
+    "warnings": [
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "neogeo": {
+        "media": "kof97.zip",
+        "installed_match": false,
+        "returned": true,
+        "sd_sha256": "e2947feca093f4a796297503f57c0b3d1908d0df6019df00fb475f830988b999"
+      }
+    },
+    "elapsed_sec": 842
+  },
+  "n64fast": {
+    "source_sha256": "307beb72ec198bc14d318aea8c3de32acc7783372b9041120b64a82a4ad1c776",
+    "pcap_sha256": "bc8a742ebef647ad8121d850808a0dbb7f410fab4faa0fedd12fbf7132cafdd4",
+    "wns_ns": 0.002,
+    "whs_ns": 0.027,
+    "warnings": [
+      "BD::TCL 103-2052",
+      "Route 35-39",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "n64fast": {
+        "media": "Super Mario 64 (USA).z64",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "bc8a742ebef647ad8121d850808a0dbb7f410fab4faa0fedd12fbf7132cafdd4"
+      },
+      "zelda77": {
+        "media": "Ocarina of Time / 4200",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "0697e842681cca69f9db8a9f4c8e5346d2393120626a73adcc152136691f1d65"
+      }
+    },
+    "elapsed_sec": 3307,
+    "zelda77_sha256": "0697e842681cca69f9db8a9f4c8e5346d2393120626a73adcc152136691f1d65"
+  },
+  "n64": {
+    "source_sha256": "9b4c47336ddebf08a8713c8554cd99277cc07c70cedc8183694fa0d1af3d53a4",
+    "pcap_sha256": "7456239e61c667c25c74d0a4e3a08b10b196a97b63932e654c744f59877e317b",
+    "wns_ns": 0.004,
+    "whs_ns": 0.024,
+    "warnings": [
+      "BD::TCL 103-2052",
+      "Route 35-39"
+    ],
+    "trials": {
+      "n64": {
+        "media": "Luigi's Mansion 64.z64",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "7456239e61c667c25c74d0a4e3a08b10b196a97b63932e654c744f59877e317b"
+      }
+    },
+    "elapsed_sec": 1043
+  },
+  "psx": {
+    "source_sha256": "0df555841e7ab5c5e7cb8b0f5a90b15f5ddeb5661cdbcda977e55a0541a14490",
+    "pcap_sha256": "89c651b3752bac2d48898d4da1a639143601d3a2c18c95a58bb84cbc3a492591",
+    "wns_ns": 0.012,
+    "whs_ns": 0.024,
+    "warnings": [
+      "BD 41-1348",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "psx": {
+        "media": "metal-gear-solid-integral/disc1/game.cue",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "89c651b3752bac2d48898d4da1a639143601d3a2c18c95a58bb84cbc3a492591"
+      }
+    },
+    "elapsed_sec": 1317
+  },
+  "saturngun": {
+    "source_sha256": "dbe796582ad76e722a166d78f05a36f57b961f5d192d05ac3ee7ecea15073f9b",
+    "pcap_sha256": "6e611fa7f3bbc0395cb230d3596b1bad4ba76f4009135a69e2fa0fc5858d5836",
+    "wns_ns": 0.02,
+    "whs_ns": 0.009,
+    "warnings": [
+      "BD 41-737",
+      "BD 41-759",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "saturngun": {
+        "media": "Gungriffon - The Eurasian Conflict (Japan)/Gungriffon - The Eurasian Conflict (Japan).cue",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "6e611fa7f3bbc0395cb230d3596b1bad4ba76f4009135a69e2fa0fc5858d5836"
+      }
+    },
+    "elapsed_sec": 794
+  },
+  "saturnzwei": {
+    "source_sha256": "dbe796582ad76e722a166d78f05a36f57b961f5d192d05ac3ee7ecea15073f9b",
+    "pcap_sha256": "0935513deac8c79bfcc0a5db008c34e40a0b3c6ece0e60176661d6d8d023aeec",
+    "wns_ns": 0.009,
+    "whs_ns": 0.027,
+    "warnings": [
+      "BD 41-737",
+      "BD 41-759",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "saturnzwei": {
+        "media": "Panzer Dragoon II Zwei (USA)/Panzer Dragoon II Zwei (USA).cue",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "0935513deac8c79bfcc0a5db008c34e40a0b3c6ece0e60176661d6d8d023aeec"
+      }
+    },
+    "elapsed_sec": 644
+  },
+  "cps1": {
+    "source_sha256": "2d95a32f8a4a64e2fe40a70d7c14f878d2ae0972d4de580de1059202d2ed566e",
+    "pcap_sha256": "8cc8e7478b7a90ac519e4ee98dc2b7d0505a5e94f19587e0731143cccb32a261",
+    "wns_ns": 0.096,
+    "whs_ns": 0.019,
+    "warnings": [
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "cps1": {
+        "media": "captcomm.zip",
+        "installed_match": false,
+        "returned": true,
+        "sd_sha256": "2cc7da19d3e1e91f62a29420869e2f86b93fe1f2a9a6d03b4e32be5d2c568069"
+      }
+    },
+    "elapsed_sec": 1343
+  },
+  "saturnguardian": {
+    "source_sha256": "dbe796582ad76e722a166d78f05a36f57b961f5d192d05ac3ee7ecea15073f9b",
+    "pcap_sha256": "3371481e32b951f50f1732994e13b748c2b4f66913d14e1edb6f10e44af33476",
+    "wns_ns": 0.272,
+    "whs_ns": 0.019,
+    "warnings": [
+      "BD 41-737",
+      "BD 41-759",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "saturnguardian": {
+        "media": "Guardian Heroes (USA)/Guardian Heroes (USA).cue",
+        "installed_match": false,
+        "returned": true,
+        "sd_sha256": "edae66af0dd47255006c3c4d5e4b6937a252e37ea4f0fb83839df2e20f966641"
+      }
+    },
+    "elapsed_sec": 571
+  },
+  "saturndaytona": {
+    "source_sha256": "dbe796582ad76e722a166d78f05a36f57b961f5d192d05ac3ee7ecea15073f9b",
+    "pcap_sha256": "eeba619b1ecffaf5d098c05581186b5f465de5ac93c25c3b15583bc5cc23a448",
+    "wns_ns": 0.007,
+    "whs_ns": 0.013,
+    "warnings": [
+      "BD 41-737",
+      "BD 41-759",
+      "Route 35-39",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "saturndaytona": {
+        "media": "Daytona USA (USA)/Daytona USA (USA).cue",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "eeba619b1ecffaf5d098c05581186b5f465de5ac93c25c3b15583bc5cc23a448"
+      }
+    },
+    "elapsed_sec": 960
+  },
+  "gbc": {
+    "source_sha256": "01da0e18ed81cd9a097b7c6e0ac48ba4b5060a0524024ad478c961b5a13731bc",
+    "pcap_sha256": "c09048196b8bf012100343288fc2b46905f90e72e9ddf462544ea0d4a6c15bc9",
+    "wns_ns": 0.627,
+    "whs_ns": 0.018,
+    "warnings": [],
+    "trials": {
+      "gbc": {
+        "media": "勇者斗恶龙1+2.gbc",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "c09048196b8bf012100343288fc2b46905f90e72e9ddf462544ea0d4a6c15bc9"
+      }
+    },
+    "elapsed_sec": 324
+  },
+  "saturnpanzer": {
+    "source_sha256": "dbe796582ad76e722a166d78f05a36f57b961f5d192d05ac3ee7ecea15073f9b",
+    "pcap_sha256": "0c37b5e2255709eced57e2783c041f1a3dd11d710abde77d5fcb54c6fcbccd5a",
+    "wns_ns": 0.327,
+    "whs_ns": 0.008,
+    "warnings": [
+      "BD 41-737",
+      "BD 41-759",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "saturnpanzer": {
+        "media": "Panzer Dragoon (USA) (5S)/Panzer Dragoon (USA) (5S).cue",
+        "installed_match": false,
+        "returned": true,
+        "sd_sha256": "f014f53e606fa4c9fb94841d4f70abdca8b3d635759f58f75365cc9dc79e1f02"
+      }
+    },
+    "elapsed_sec": 655
+  },
+  "gba": {
+    "source_sha256": "456e4c6088b1516976f7bdf392d58f8488752ca1a8311d1c4a5b7625e1f5eb2f",
+    "pcap_sha256": "8b384ba195feb76af9f4da76f13c0ac62a7a84b6e0aa99d07aec2977f017247c",
+    "wns_ns": 0.036,
+    "whs_ns": 0.011,
+    "warnings": [
+      "Common 17-55",
+      "Route 35-39",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "gba": {
+        "media": "光明之魂2.gba",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "8b384ba195feb76af9f4da76f13c0ac62a7a84b6e0aa99d07aec2977f017247c"
+      }
+    },
+    "elapsed_sec": 821
+  },
+  "saturnleynos": {
+    "source_sha256": "dbe796582ad76e722a166d78f05a36f57b961f5d192d05ac3ee7ecea15073f9b",
+    "pcap_sha256": "92c6f5239113139b6939beccf66d788138eae762930383470adaeaf5268a3706",
+    "wns_ns": 0.022,
+    "whs_ns": 0.025,
+    "warnings": [
+      "BD 41-737",
+      "BD 41-759",
+      "Route 35-39",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "saturnleynos": {
+        "media": "Assault Suit Leynos 2 (Japan)/Assault Suit Leynos 2 (Japan).cue",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "92c6f5239113139b6939beccf66d788138eae762930383470adaeaf5268a3706"
+      }
+    },
+    "elapsed_sec": 719
+  },
+  "n64animal": {
+    "source_sha256": "5feb414a3baba4199bbd290c25b8a05cdb52bf20e5b60ec10c0844b8eb881000",
+    "pcap_sha256": "d3bfccdbceac827f7b6cf060c603829a16a23bd74be6328d03e183e8c9c032d8",
+    "wns_ns": 0.003,
+    "whs_ns": 0.01,
+    "warnings": [
+      "BD::TCL 103-2052",
+      "Route 35-39",
+      "Vivado 12-3645"
+    ],
+    "trials": {
+      "n64animal": {
+        "media": "Animal Forest (Japan) [T-En by Zoinkity v021210] [i] [n].z64",
+        "installed_match": true,
+        "returned": true,
+        "sd_sha256": "d3bfccdbceac827f7b6cf060c603829a16a23bd74be6328d03e183e8c9c032d8"
+      }
+    },
+    "elapsed_sec": 1302
+  }
+}
