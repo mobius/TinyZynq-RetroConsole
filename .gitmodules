@@ -55,3 +55,6 @@
 [submodule "tinyzynq-shared-homebrew"]
 	path = shared/homebrew
 	url = ../tinyzynq-shared-homebrew.git
+[submodule "tinyzynq-native"]
+	path = platforms/native
+	url = ../tinyzynq-native.git

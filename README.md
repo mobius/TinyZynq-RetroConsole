@@ -1,6 +1,6 @@
 # TinyZynq RetroConsole
 
-总仓库固定 16 个平台和 3 个共用组件的 Git 提交。每个平台在 `platforms/` 下有独立仓库与历史。源码快照保留原工程的相对路径，便于对照现有构建目录和构建日志。
+总仓库固定 17 个平台（含原生 FPS）和 3 个共用组件的 Git 提交。每个平台在 `platforms/` 下有独立仓库与历史。源码快照保留原工程的相对路径，便于对照现有构建目录和构建日志。
 
 | 平台 | 子模块 |
 |---|---|
@@ -20,8 +20,15 @@
 | Sega Saturn | [saturn](platforms/saturn) |
 | Nintendo 64 | [n64](platforms/n64) |
 | Sega Master System | [sms](platforms/sms) |
+| 原生 FPS（Doom、Quake、Heretic、Hexen） | [native](platforms/native) |
 
 共用部分位于 [统一启动器与板级接口](shared/multicore)、[街机共用装配与运行代码](shared/arcade) 和 [Zed 自制游戏开发环境](shared/homebrew)。
+
+## 原生 FPS
+
+四款游戏共用一份 FPGA 位流，集中在主菜单的「原生 FPS」组。详见[架构图、SD 路径和操作说明](https://github.com/mobius/tinyzynq-native/blob/38a203137a84cd8f58ff0b50e04e7bd8c3c417fb/nativefps/README.md)。在 Windows 上从主仓运行 `pythonw platforms/native/nativefps/controller.pyw`。默认使用 PrBoom 布局，按 F2 切换 Quake。
+
+Heretic 默认在 ARM 绘制地板和天花板，避免实机纹理单元超时。兼容版从板上菜单启动两次，自动演示 105.012 秒提交 6,300 帧，第二轮进入第一关后累计 50 秒提交 3,000 帧，两次均无跳帧。游戏数据和存档保留在 SD 卡上。
 
 ## 本机开发和回归
 
@@ -33,7 +40,7 @@ Git 子模块是源码发布快照。完整构建还需要对应工程文档记�
 
 ## 从 GitHub 获取源码
 
-主仓库和 19 个子模块都是私有仓库。请用拥有这些仓库读取权限的 GitHub 账号登录 Git Credential Manager。Windows 建议选用较短的本地路径。
+主仓库和 20 个子模块都是私有仓库。请用拥有这些仓库读取权限的 GitHub 账号登录 Git Credential Manager。Windows 建议选用较短的本地路径。
 
 ~~~powershell
 git clone --recurse-submodules https://github.com/mobius/TinyZynq-RetroConsole.git
