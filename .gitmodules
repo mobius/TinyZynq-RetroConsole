@@ -58,3 +58,6 @@
 [submodule "tinyzynq-native"]
 	path = platforms/native
 	url = ../tinyzynq-native.git
+[submodule "tinyzynq-psp"]
+	path = platforms/psp
+	url = ../tinyzynq-psp.git

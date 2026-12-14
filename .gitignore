@@ -8,3 +8,8 @@
 !/BUILD.md
 !/FPGA-PRODUCTION.md
 /tools/__pycache__/
+!/docs/
+/docs/*
+!/docs/screens/
+/docs/screens/*
+!/docs/screens/*.png

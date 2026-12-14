@@ -1,10 +1,32 @@
 # TinyZynq RetroConsole
 
-总仓库固定 17 个平台（含原生 FPS）和 3 个共用组件的 Git 提交。每个平台在 `platforms/` 下有独立仓库与历史。源码快照保留原工程的相对路径，便于对照现有构建目录和构建日志。
+**一块 XC7Z010，按游戏切换硬件。** 上电后由 ARM 端的 Linux 读取 SD 卡、显示菜单并管理核心切换。选定游戏后，系统载入对应的 FPGA 位流和运行程序，按板上 KEY1 可返回菜单。
+
+## 实机画面
+
+<table>
+<tr>
+<td width="45%" align="center"><img src="docs/screens/menu.png" width="360" alt="Tiny Zynq 主菜单，当前选中 PlayStation，下方为双列 15 个入口"></td>
+<td width="55%" align="center"><img src="docs/screens/atlantis.png" width="480" alt="战神 斯巴达之魂，亚特兰蒂斯战斗实机帧"><br><img src="docs/screens/scene.png" width="480" alt="斯巴达之魂近景对照帧"></td>
+</tr>
+<tr>
+<td><strong>主菜单</strong> · 7010 显存读回，按竖屏阅读方向还原</td>
+<td><strong>斯巴达之魂</strong> · 上图为第 9235 次模拟垂直同步时的板上战斗帧，下图为开发阶段的场景参考帧</td>
+</tr>
+</table>
+
+菜单截图中的 15 项是这张 SD 卡的启动入口。CPS-1 和 CPS-1.5 共用一项，原生 FPS 也是一个分组。**PSP 目前单独试运行，尚未加入菜单。**
+
+[PSP 实验记录](https://github.com/mobius/tinyzynq-psp#readme) · 《战神：斯巴达之魂》已在 7010 上完成战斗片段回放。组合输入下 51 次画面更新耗时 31.82 秒，约 1.60 FPS，声音仍断续。右图记录了渲染进展，距离实时游玩还有明显差距。
+
+## 平台与组件
+
+主仓固定 18 个平台子模块（含原生 FPS 和实验中的 PSP）及 3 个共用组件。每个平台在 `platforms/` 下有独立仓库与历史。源码快照保留原工程的相对路径，便于对照现有构建目录和构建日志。
 
 | 平台 | 子模块 |
 |---|---|
 | PlayStation | [psx](platforms/psx) |
+| PlayStation Portable · 研发中 | [psp](platforms/psp) · [战斗回放与验证方法](https://github.com/mobius/tinyzynq-psp#readme) |
 | Mega Drive | [megadrive](platforms/megadrive) |
 | FC / NES | [nes](platforms/nes) |
 | SFC / SNES | [snes](platforms/snes) |
@@ -40,13 +62,15 @@ Git 子模块是源码发布快照。完整构建还需要对应工程文档记�
 
 ## 从 GitHub 获取源码
 
-主仓库和 20 个子模块都是私有仓库。请用拥有这些仓库读取权限的 GitHub 账号登录 Git Credential Manager。Windows 建议选用较短的本地路径。
+主仓库和 21 个子模块都是私有仓库。请用拥有这些仓库读取权限的 GitHub 账号登录 Git Credential Manager。Windows 建议选用较短的本地路径。
 
 ~~~powershell
 git clone --recurse-submodules https://github.com/mobius/TinyZynq-RetroConsole.git
 cd TinyZynq-RetroConsole
 py -3.11 tools/verify-production.py all
 ~~~
+
+`verify-production.py all` 覆盖生产清单。PSP 实验单独运行 `bash platforms/psp/tests/check.sh`，依赖见子仓 README。
 
 如果已经克隆主仓库，运行 `git submodule sync --recursive` 和 `git submodule update --init --recursive` 即可同步锁定版本。请勿用 `--remote` 替代版本固定操作。
 
