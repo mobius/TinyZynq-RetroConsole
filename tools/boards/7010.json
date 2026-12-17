@@ -1,0 +1,9 @@
+{
+  "id": "7010",
+  "part": "xc7z010clg400-1",
+  "validation": "hardware-baseline",
+  "pinout": "tinyzynq-7010-hdmi",
+  "ps7": "existing-production-16bit",
+  "pcap_bytes": 2083740,
+  "hardware_checks": []
+}

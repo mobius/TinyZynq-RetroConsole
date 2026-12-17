@@ -61,3 +61,6 @@
 [submodule "tinyzynq-psp"]
 	path = platforms/psp
 	url = ../tinyzynq-psp.git
+[submodule "tinyzynq-nds"]
+	path = platforms/nds
+	url = ../tinyzynq-nds.git

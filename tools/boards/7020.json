@@ -1,0 +1,14 @@
+{
+  "id": "7020",
+  "part": "xc7z020clg400-1",
+  "validation": "offline-only",
+  "pinout": "tinyzynq-7010-hdmi",
+  "ps7": "existing-production-16bit",
+  "pcap_bytes": 4045564,
+  "hardware_checks": [
+    "part and speed grade",
+    "pinout and bank voltages",
+    "DDR part, width, capacity and calibration",
+    "SD boot, HDMI, inputs and audio"
+  ]
+}

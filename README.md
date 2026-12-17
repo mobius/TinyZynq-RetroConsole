@@ -2,6 +2,12 @@
 
 **一块 XC7Z010，按游戏切换硬件。** 上电后由 ARM 端的 Linux 读取 SD 卡、显示菜单并管理核心切换。选定游戏后，系统载入对应的 FPGA 位流和运行程序，按板上 KEY1 可返回菜单。
 
+## Nintendo DS 与统一手柄
+
+当前 XC7Z010 的 SD 菜单提供 16 个入口，Nintendo DS 位于第 15 项。将自己的卡带镜像放在 `/roms/nds/`。进入游戏后，在 [Orbit Control](tools/orbit_pad/README.md) 选择 Nintendo DS，用鼠标拖动或右摇杆与 RT 操作下屏。按板上 KEY1 返回主菜单，用 Ctrl+F2 在游戏和菜单映射之间切换。详见 [NDS 测试结果与版本限制](https://github.com/mobius/tinyzynq-nds/blob/main/console/README.md)。
+
+Windows 下双击 [Orbit-Control.cmd](tools/Orbit-Control.cmd) 即可启动。手柄依赖 `shared/homebrew`、`platforms/native` 和 `platforms/pc88` 三个子模块。仓库不附带游戏数据或存档。
+
 ## 实机画面
 
 <table>
@@ -15,13 +21,13 @@
 </tr>
 </table>
 
-菜单截图中的 15 项是这张 SD 卡的启动入口。CPS-1 和 CPS-1.5 共用一项，原生 FPS 也是一个分组。**PSP 目前单独试运行，尚未加入菜单。**
+菜单截图记录的是接入 Nintendo DS 前的 15 项界面。CPS-1 和 CPS-1.5 共用一项，原生 FPS 也是一个分组。**PSP 目前单独试运行，尚未加入菜单。**
 
 [PSP 实验记录](https://github.com/mobius/tinyzynq-psp#readme) · 《战神：斯巴达之魂》已在 7010 上完成战斗片段回放。组合输入下 51 次画面更新耗时 31.82 秒，约 1.60 FPS，声音仍断续。右图记录了渲染进展，距离实时游玩还有明显差距。
 
 ## 平台与组件
 
-主仓固定 18 个平台子模块（含原生 FPS 和实验中的 PSP）及 3 个共用组件。每个平台在 `platforms/` 下有独立仓库与历史。源码快照保留原工程的相对路径，便于对照现有构建目录和构建日志。
+主仓固定 19 个平台子模块（含原生 FPS 和实验中的 PSP）及 3 个共用组件。每个平台在 `platforms/` 下有独立仓库与历史。源码快照保留原工程的相对路径，便于对照现有构建目录和构建日志。
 
 | 平台 | 子模块 |
 |---|---|
@@ -41,6 +47,7 @@
 | PC-98 | [pc98](platforms/pc98) |
 | Sega Saturn | [saturn](platforms/saturn) |
 | Nintendo 64 | [n64](platforms/n64) |
+| Nintendo DS | [nds](platforms/nds) · [7010 测试记录](https://github.com/mobius/tinyzynq-nds/blob/main/console/README.md) |
 | Sega Master System | [sms](platforms/sms) |
 | 原生 FPS（Doom、Quake、Heretic、Hexen） | [native](platforms/native) |
 
@@ -62,7 +69,7 @@ Git 子模块是源码发布快照。完整构建还需要对应工程文档记�
 
 ## 从 GitHub 获取源码
 
-主仓库和 21 个子模块都是私有仓库。请用拥有这些仓库读取权限的 GitHub 账号登录 Git Credential Manager。Windows 建议选用较短的本地路径。
+主仓公开，22 个子模块需要单独的访问权限。请用拥有这些仓库读取权限的 GitHub 账号登录 Git Credential Manager。Windows 建议选用较短的本地路径。
 
 ~~~powershell
 git clone --recurse-submodules https://github.com/mobius/TinyZynq-RetroConsole.git
